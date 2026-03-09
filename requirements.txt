@@ -1,0 +1,5 @@
+customtkinter
+edge-tts
+simpleaudio
+numpy
+PyPDF2

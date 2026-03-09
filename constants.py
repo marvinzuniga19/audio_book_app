@@ -1,0 +1,9 @@
+# constants.py
+APP_TITLE = "Audiobook con Interfaz Gráfica"
+WINDOW_SIZE = "700x700"
+DEFAULT_RATE = 200
+DEFAULT_VOLUME = 1.0
+RATE_MIN = 50
+RATE_MAX = 300
+VOLUME_MIN = 0.0
+VOLUME_MAX = 1.0
